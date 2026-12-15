@@ -1,0 +1,11 @@
+7369 debt 3371536 cash 1118556
+(200, {'company_id': 'co-44345', 'deduplicated': False, 'ok': True, 'queued': 1})
+7381 debt 2407310 cash 477801
+(200, {'company_id': 'co-44345', 'deduplicated': False, 'ok': True, 'queued': 1})
+7394 debt 2083568 cash 658615
+(200, {'company_id': 'co-44345', 'deduplicated': False, 'ok': True, 'queued': 1})
+7406 debt 1577791 cash 466096
+(200, {'company_id': 'co-44345', 'deduplicated': False, 'ok': True, 'queued': 1})
+7470 debt 1276346 cash 1820093
+(200, {'company_id': 'co-44345', 'deduplicated': False, 'ok': True, 'queued': 1})
+7482 debt 0 cash 863431

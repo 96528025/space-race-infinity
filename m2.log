@@ -1,0 +1,411 @@
+ACT 5266 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5269 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5271 200 ['bind_site_autonomy', 'launch_transit']
+T 5273 cash 1769481 nev 2984030 comp 89101 asm 5 transits 2
+ACT 5273 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5275 200 ['bind_site_autonomy', 'launch_transit']
+ACT 5277 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5279 200 ['bind_site_autonomy', 'launch_transit']
+T 5281 cash 409516 nev 2332042 comp 101500 asm 7 transits 4
+T 5288 cash 419946 nev 2341035 comp 111929 asm 7 transits 4
+T 5297 cash 433325 nev 2352599 comp 125308 asm 7 transits 4
+ACT 5299 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 5301 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 5306 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 5308 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 5313 cash 509418 nev 1891125 comp 201402 asm 7 transits 0
+T 5321 cash 540157 nev 1928774 comp 264222 asm 7 transits 0
+T 5329 cash 596339 nev 1977741 comp 313322 asm 7 transits 0
+T 5337 cash 651747 nev 2032999 comp 368731 asm 7 transits 0
+ACT 5341 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 5345 cash 59411 nev 1836966 comp 426148 asm 8 transits 0
+T 5352 cash 109593 nev 1887017 comp 476330 asm 8 transits 0
+T 5361 cash 174378 nev 1951635 comp 541115 asm 8 transits 0
+T 5369 cash 232116 nev 2009229 comp 598853 asm 8 transits 0
+ACT 5376 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 5377 cash 2027226 nev 1658867 comp 655803 asm 9 transits 1
+ACT 5379 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5381 200 ['bind_site_autonomy', 'launch_transit']
+ACT 5382 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 5384 cash 601849 nev 934509 comp 705207 asm 11 transits 3
+ACT 5386 200 ['bind_site_autonomy', 'launch_transit']
+T 5392 cash 670628 nev 1003960 comp 785236 asm 11 transits 3
+T 5400 cash 707568 nev 984838 comp 863355 asm 11 transits 3
+ACT 5404 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5406 200 ['launch_transit', 'bind_site_autonomy', 'launch_transit']
+T 5408 cash 58116 nev 683198 comp 952369 asm 12 transits 3
+ACT 5408 200 ['deploy_kit', 'bind_site_autonomy', 'bind_site_autonomy', 'launch_transit', 'scrap_assembly']
+ACT 5410 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 5415 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 5417 cash 189284 nev 414048 comp 1083547 asm 12 transits 2
+T 5424 cash 305396 nev 542759 comp 1216223 asm 12 transits 2
+T 5432 cash 437842 nev 655171 comp 1332105 asm 12 transits 2
+ACT 5436 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 5438 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 5440 cash 581603 nev 524901 comp 1475881 asm 12 transits 0
+T 5448 cash 739598 nev 679628 comp 1633876 asm 12 transits 0
+ACT 5448 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5450 200 ['bind_site_autonomy', 'launch_transit']
+T 5456 cash 168551 nev 454649 comp 1791273 asm 13 transits 1
+T 5465 cash 345791 nev 627790 comp 1968513 asm 13 transits 1
+T 5473 cash 502539 nev 780891 comp 2125261 asm 13 transits 1
+ACT 5477 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5479 200 ['launch_transit']
+ACT 5482 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'launch_transit']
+ACT 5484 200 ['launch_transit']
+ACT 5487 200 ['launch_transit']
+T 5489 cash 251312 nev 798435 comp 2441887 asm 14 transits 0
+ACT 5489 200 ['launch_transit']
+T 5496 cash 392769 nev 937002 comp 2583345 asm 14 transits 0
+T 5504 cash 554339 nev 1095265 comp 2744914 asm 14 transits 0
+ACT 5508 200 ['launch_transit']
+ACT 5510 200 ['launch_transit']
+T 5512 cash 715796 nev 1253412 comp 2906372 asm 14 transits 0
+ACT 5512 200 ['launch_transit']
+ACT 5514 200 ['launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5516 200 ['launch_transit', 'bind_site_autonomy', 'launch_transit']
+ACT 5519 200 ['launch_transit']
+T 5521 cash 167393 nev 1055678 comp 3089601 asm 15 transits 1
+ACT 5521 200 ['launch_transit']
+ACT 5523 200 ['launch_transit']
+ACT 5525 200 ['launch_transit']
+T 5528 cash 308526 nev 1193585 comp 3230735 asm 15 transits 1
+ACT 5528 200 ['launch_transit']
+ACT 5530 200 ['launch_transit']
+ACT 5533 200 ['launch_transit']
+ACT 5535 200 ['launch_transit']
+T 5537 cash 485658 nev 1366568 comp 3407866 asm 15 transits 1
+ACT 5537 200 ['launch_transit']
+ACT 5539 200 ['launch_transit']
+ACT 5542 200 ['launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 5544 cash 52724 nev 1337099 comp 3543147 asm 16 transits 1
+ACT 5544 200 ['launch_transit', 'launch_transit']
+ACT 5547 200 ['deploy_kit', 'bind_site_autonomy', 'launch_transit', 'scrap_assembly', 'launch_transit']
+ACT 5549 200 ['launch_transit', 'launch_transit']
+ACT 5551 200 ['launch_transit', 'launch_transit']
+T 5553 cash 232770 nev 1378136 comp 3723192 asm 16 transits 0
+ACT 5553 200 ['launch_transit', 'launch_transit']
+ACT 5555 200 ['launch_transit', 'launch_transit']
+ACT 5557 200 ['launch_transit', 'launch_transit']
+ACT 5559 200 ['launch_transit', 'launch_transit']
+T 5561 cash 399149 nev 1561691 comp 3910510 asm 16 transits 0
+ACT 5561 200 ['launch_transit', 'launch_transit']
+ACT 5563 200 ['launch_transit', 'launch_transit']
+ACT 5567 200 ['bind_site_autonomy', 'launch_transit', 'bind_site_autonomy', 'launch_transit']
+T 5569 cash 279273 nev 1533723 comp 4074821 asm 16 transits 2
+T 5576 cash 421585 nev 1652320 comp 4196490 asm 16 transits 2
+T 5585 cash 608088 nev 1834212 comp 4382993 asm 16 transits 2
+T 5592 cash 753667 nev 1976201 comp 4528572 asm 16 transits 2
+ACT 5596 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5597 200 ['deploy_kit', 'bind_site_autonomy', 'deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'scrap_assembly']
+ACT 5599 200 ['bind_site_autonomy', 'launch_transit']
+T 5601 cash 227630 nev 1524474 comp 4724406 asm 17 transits 1
+T 5608 cash 542670 nev 1836210 comp 4889446 asm 17 transits 1
+T 5616 cash 727913 nev 2017677 comp 5074690 asm 17 transits 1
+ACT 5621 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 5623 200 ['bind_site_autonomy', 'launch_transit']
+T 5625 cash 200935 nev 1835384 comp 5283718 asm 18 transits 2
+ACT 5629 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 5633 cash 392135 nev 1892098 comp 5474918 asm 18 transits 1
+T 5641 cash 587349 nev 2083507 comp 5670132 asm 18 transits 1
+ACT 5653 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 5657 cash 248548 nev 1955716 comp 6064453 asm 19 transits 0
+ACT 5657 200 ['bind_site_autonomy', 'launch_transit']
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ACT 6378 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6381 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6383 200 ['bind_site_autonomy', 'launch_transit']
+T 6385 cash 15677209 nev 17623057 comp 22717956 asm 21 transits 2
+ACT 6385 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6750 200 ['deploy_kit', 'bind_site_autonomy', 'deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 6752 cash 20847984 nev 22870189 comp 29144226 asm 22 transits 1
+T 6921 cash 23567273 nev 25319172 comp 31863515 asm 21 transits 0
+ACT 6921 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6923 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6925 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6927 200 ['bind_site_autonomy', 'launch_transit']
+T 6929 cash 22443968 nev 24889426 comp 31985660 asm 23 transits 2
+ACT 6929 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6932 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6934 200 ['bind_site_autonomy', 'launch_transit']
+T 6936 cash 21205440 nev 24349974 comp 32094955 asm 25 transits 4
+ACT 6936 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6938 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6939 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6942 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6943 200 ['bind_site_autonomy', 'launch_transit']
+T 6945 cash 19135486 nev 23320322 comp 32228802 asm 28 transits 6
+ACT 6945 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6947 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6949 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6951 200 ['bind_site_autonomy', 'launch_transit']
+T 6953 cash 17766829 nev 22640960 comp 32349060 asm 30 transits 8
+ACT 6953 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6955 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6957 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6959 200 ['bind_site_autonomy', 'launch_transit']
+T 6961 cash 16397061 nev 21700853 comp 32475921 asm 32 transits 8
+ACT 6961 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6963 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+ACT 6965 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6967 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+T 6969 cash 15028013 nev 20623420 comp 32611481 asm 34 transits 8
+ACT 6969 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6971 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6973 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6975 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+T 6977 cash 13654708 nev 19682771 comp 32750980 asm 36 transits 7
+ACT 6977 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6979 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6981 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6983 200 ['bind_site_autonomy', 'launch_transit']
+T 6985 cash 12282630 nev 18740563 comp 32900129 asm 38 transits 7
+ACT 6985 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6987 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6989 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6991 200 ['bind_site_autonomy', 'launch_transit']
+T 6993 cash 11055319 nev 17943075 comp 33052701 asm 40 transits 7
+ACT 6993 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6995 200 ['bind_site_autonomy', 'launch_transit']
+ACT 6997 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 6999 200 ['bind_site_autonomy', 'launch_transit']
+T 7001 cash 9679875 nev 16997408 comp 33216039 asm 42 transits 7
+ACT 7001 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7003 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7005 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7007 200 ['bind_site_autonomy', 'launch_transit']
+T 7009 cash 8298232 nev 16045498 comp 33382333 asm 44 transits 7
+ACT 7009 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7012 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7014 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+T 7016 cash 6883972 nev 15069076 comp 33525747 asm 46 transits 8
+ACT 7016 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7018 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+ACT 7020 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7022 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+T 7024 cash 5484313 nev 14110112 comp 33693679 asm 48 transits 8
+ACT 7024 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7026 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+ACT 7028 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7030 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+T 7032 cash 4075016 nev 13141466 comp 33861937 asm 50 transits 8
+ACT 7032 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7034 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+ACT 7036 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7038 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+T 7040 cash 2638523 nev 12139996 comp 34013254 asm 52 transits 8
+ACT 7040 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7042 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'bind_site_autonomy', 'launch_transit']
+ACT 7044 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7046 200 ['bind_site_autonomy', 'launch_transit']
+T 7048 cash 1194563 nev 11119192 comp 34166854 asm 54 transits 7
+ACT 7048 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7050 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7052 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7056 cash 546075 nev 10541972 comp 34318186 asm 55 transits 6
+ACT 7056 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 7061 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 7063 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 7065 cash 72614 nev 10011685 comp 34489827 asm 56 transits 4
+ACT 7065 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7070 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7072 cash 200602 nev 10001728 comp 34617818 asm 56 transits 3
+ACT 7072 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 7077 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7080 cash 360447 nev 9894624 comp 34777663 asm 56 transits 1
+ACT 7080 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7089 cash 320528 nev 9919842 comp 34987743 asm 56 transits 1
+ACT 7095 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7097 cash 511930 nev 9970847 comp 35179145 asm 56 transits 0
+T 7105 cash 703702 nev 10157636 comp 35370918 asm 56 transits 0
+ACT 7110 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 7112 cash 94768 nev 9898970 comp 35532825 asm 57 transits 0
+ACT 7112 200 ['bind_site_autonomy', 'launch_transit']
+T 7121 cash 318116 nev 10116288 comp 35756174 asm 57 transits 1
+T 7129 cash 659998 nev 10452799 comp 35948056 asm 57 transits 1
+T 7136 cash 823251 nev 10611346 comp 36111308 asm 57 transits 1
+ACT 7136 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7138 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7142 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7144 cash 260268 nev 10256682 comp 36324342 asm 58 transits 1
+T 7153 cash 502557 nev 10504984 comp 36579410 asm 58 transits 1
+T 7160 cash 666228 nev 10651814 comp 36730303 asm 58 transits 1
+ACT 7167 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+T 7168 cash 87885 nev 10421797 comp 36921234 asm 59 transits 1
+ACT 7168 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 7170 200 ['bind_site_autonomy', 'launch_transit']
+T 7177 cash 303709 nev 10496294 comp 37137060 asm 59 transits 1
+T 7192 cash 800827 nev 10983218 comp 37484178 asm 59 transits 1
+ACT 7193 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7197 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7199 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7201 cash 253986 nev 10643000 comp 37705259 asm 60 transits 1
+T 7209 cash 442870 nev 10826413 comp 37894142 asm 60 transits 1
+T 7224 cash 802050 nev 11175318 comp 38253322 asm 60 transits 1
+ACT 7226 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7233 cash 137643 nev 11128611 comp 38519022 asm 60 transits 0
+T 7240 cash 292525 nev 11249531 comp 38643799 asm 60 transits 0
+T 7248 cash 249616 nev 11401479 comp 38850890 asm 60 transits 0
+T 7257 cash 401858 nev 11747913 comp 39103132 asm 60 transits 0
+T 7265 cash 629890 nev 11970809 comp 39331164 asm 60 transits 0
+T 7272 cash 830839 nev 12167261 comp 39532113 asm 60 transits 0
+T 7280 cash 1067419 nev 12398698 comp 39768694 asm 60 transits 0
+T 7288 cash 1300123 nev 12626254 comp 40001398 asm 60 transits 0
+T 7297 cash 1551880 nev 12872210 comp 40253154 asm 60 transits 0
+T 7304 cash 1752002 nev 13067005 comp 40453276 asm 60 transits 0
+T 7312 cash 1987683 nev 13324737 comp 40718647 asm 60 transits 0
+T 7321 cash 2256642 nev 13557226 comp 40957916 asm 60 transits 0
+T 7329 cash 2652122 nev 13945942 comp 41203396 asm 60 transits 0
+T 7337 cash 2897573 nev 14184646 comp 41448890 asm 60 transits 0
+ACT 7338 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7341 200 ['bind_site_autonomy', 'launch_transit', 'build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7343 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7344 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7347 200 ['build_assembly', 'build_assembly', 'spot_trade', 'spot_trade', 'spot_trade', 'spot_trade', 'bind_flight_software', 'refuel_assembly', 'launch_transit']
+ACT 7348 200 ['bind_site_autonomy', 'launch_transit']
+ACT 7350 200 ['bind_site_autonomy', 'launch_transit']
+T 7352 cash 664117 nev 13116737 comp 41857758 asm 64 transits 4
+T 7361 cash 905482 nev 13350634 comp 42099272 asm 64 transits 4
+T 7369 cash 1118556 nev 13581573 comp 42339436 asm 64 transits 3
+ACT 7369 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+ACT 7373 200 ['deploy_kit', 'bind_site_autonomy', 'scrap_assembly']
+T 7377 cash 368486 nev 13493870 comp 42531208 asm 64 transits 2
+ACT 7380 200 ['deploy_kit', 'bind_site_autonomy', 'deploy_kit', 'bind_site_autonomy', 'scrap_assembly', 'scrap_assembly']
+T 7385 cash 261434 nev 13443175 comp 42751975 asm 64 transits 0
+T 7400 cash 308013 nev 13991938 comp 43157195 asm 64 transits 0
+T 7464 cash 1668253 nev 15668224 comp 44858029 asm 64 transits 0
+T 7473 cash 621795 nev 15871539 comp 45063545 asm 64 transits 0
+T 7481 cash 835602 nev 16084183 comp 45277421 asm 64 transits 0
+T 7496 cash 1226143 nev 16472585 comp 45668098 asm 64 transits 0
+T 7505 cash 1458718 nev 16703868 comp 45900742 asm 64 transits 0
+T 7513 cash 1813920 nev 17057941 comp 46106012 asm 64 transits 0
+T 7521 cash 2018749 nev 17286422 comp 46335843 asm 64 transits 0
+T 7528 cash 2204693 nev 17446574 comp 46496922 asm 64 transits 0
+T 7536 cash 2409472 nev 17650212 comp 46701769 asm 64 transits 0
+T 7545 cash 2628772 nev 17868243 comp 46921137 asm 64 transits 0
+T 7553 cash 2820343 nev 18058683 comp 47112753 asm 64 transits 0
+T 7568 cash 3179865 nev 18416068 comp 47472389 asm 64 transits 0
+T 7577 cash 3560973 nev 18823626 comp 47731424 asm 64 transits 0
+T 7584 cash 3737996 nev 18971948 comp 47880657 asm 64 transits 0
+T 7592 cash 3935720 nev 19168533 comp 48078449 asm 64 transits 0
+T 7601 cash 4146929 nev 19378487 comp 48289703 asm 64 transits 0
+T 7609 cash 4333784 nev 19564209 comp 48476626 asm 64 transits 0
+T 7616 cash 4496150 nev 19748592 comp 48662244 asm 64 transits 0
+T 7625 cash 4715375 nev 19943514 comp 48858331 asm 64 transits 0
+T 7640 cash 5233899 nev 20459925 comp 49226990 asm 64 transits 0
+T 7648 cash 5418603 nev 20643500 comp 49411763 asm 64 transits 0
+T 7657 cash 5627140 nev 20850770 comp 49620346 asm 64 transits 0
+T 7664 cash 5789288 nev 21011935 comp 49782562 asm 64 transits 0
+T 7673 cash 6000751 nev 21222129 comp 49994093 asm 64 transits 0
+T 7681 cash 6205106 nev 21425367 comp 50198494 asm 64 transits 0
+T 7696 cash 6560792 nev 21778956 comp 50554293 asm 64 transits 0
+T 7705 cash 6914956 nev 22131855 comp 50758526 asm 64 transits 0
+T 7713 cash 7096039 nev 22311808 comp 50939676 asm 64 transits 0
+T 7720 cash 7253562 nev 22468341 comp 51097268 asm 64 transits 0
+T 7729 cash 7456965 nev 22670451 comp 51300739 asm 64 transits 0
+T 7737 cash 7636124 nev 22848458 comp 51479944 asm 64 transits 0
+T 7752 cash 7995498 nev 23204866 comp 51839431 asm 64 transits 0
+T 7761 cash 8222892 nev 23455360 comp 52092193 asm 64 transits 0
+T 7768 cash 8399119 nev 23604967 comp 52243189 asm 64 transits 0
+T 7776 cash 8750246 nev 23954333 comp 52444385 asm 64 transits 0
+T 7785 cash 8964309 nev 24166723 comp 52658516 asm 64 transits 0
+T 7793 cash 9143056 nev 24344329 comp 52837308 asm 64 transits 0
+T 7800 cash 9299327 nev 24499599 comp 52993648 asm 64 transits 0
+T 7808 cash 9477099 nev 24676222 comp 53171465 asm 64 transits 0
+T 7817 cash 9676511 nev 24874341 comp 53370946 asm 64 transits 0
+T 7824 cash 9830500 nev 25027327 comp 53525003 asm 64 transits 0
+T 7832 cash 10005613 nev 25201300 comp 53700184 asm 64 transits 0
+T 7841 cash 10354943 nev 25549346 comp 53899582 asm 64 transits 0
+T 7849 cash 10532189 nev 25725448 comp 54076874 asm 64 transits 0
+T 7864 cash 10860277 nev 26051384 comp 54405007 asm 64 transits 0
+T 7873 cash 11054471 nev 26265861 comp 54620930 asm 64 transits 0
+T 7880 cash 11205350 nev 26394139 comp 54750080 asm 64 transits 0
+T 7888 cash 11379405 nev 26567027 comp 54924135 asm 64 transits 0
+T 7897 cash 11573590 nev 26759900 comp 55118321 asm 64 transits 0
+T 7905 cash 11895609 nev 27080752 comp 55290339 asm 64 transits 0
+T 7912 cash 12046019 nev 27251702 comp 55462477 asm 64 transits 0
+T 7920 cash 12216438 nev 27399382 comp 55611169 asm 64 transits 0
+T 7929 cash 12409509 nev 27591147 comp 55804240 asm 64 transits 0
+T 7936 cash 12561064 nev 27741683 comp 55955794 asm 64 transits 0
+T 7945 cash 12755276 nev 27934582 comp 56150006 asm 64 transits 0
+T 7953 cash 12929080 nev 28107213 comp 56323810 asm 64 transits 0
+T 7960 cash 13081186 nev 28258288 comp 56475917 asm 64 transits 0
+T 7968 cash 13252984 nev 28428901 comp 56647714 asm 64 transits 0
+T 7977 cash 13598345 nev 28794341 comp 56864637 asm 64 transits 0
+T 7984 cash 13747188 nev 28920731 comp 56991919 asm 64 transits 0
+T 7992 cash 13916928 nev 29110334 comp 57182855 asm 64 transits 0
+T 8001 cash 14108159 nev 29279170 comp 57352890 asm 64 transits 0
+T 8368 cash 21678240 nev 36791897 comp 64922970 asm 64 transits 0
+T 8377 cash 21853237 nev 36965600 comp 65097967 asm 64 transits 0
+T 8384 cash 21991318 nev 37102676 comp 65236048 asm 64 transits 0
+T 8392 cash 22149519 nev 37259730 comp 65394249 asm 64 transits 0
+T 8401 cash 22477025 nev 37585953 comp 65571755 asm 64 transits 0
+T 8409 cash 22634770 nev 37742544 comp 65729501 asm 64 transits 0
+T 8416 cash 22771443 nev 37878231 comp 65866174 asm 64 transits 0
+T 8425 cash 22947393 nev 38052914 comp 66042124 asm 64 transits 0
+T 8433 cash 23105488 nev 38209885 comp 66200218 asm 64 transits 0
+T 8800 cash 30248833 nev 45299384 comp 73343563 asm 64 transits 0
+T 8808 cash 30393996 nev 45443425 comp 73488726 asm 64 transits 0
+T 8816 cash 30538464 nev 45586780 comp 73633194 asm 64 transits 0
+T 8825 cash 30849248 nev 45896310 comp 73793978 asm 64 transits 0
+T 8833 cash 30992857 nev 46038803 comp 73937588 asm 64 transits 0
+T 8840 cash 31118992 nev 46163958 comp 74063722 asm 64 transits 0
+T 8848 cash 31262776 nev 46306620 comp 74207506 asm 64 transits 0
+T 8857 cash 31424681 nev 46485210 comp 74387508 asm 64 transits 0
+T 8864 cash 31550722 nev 46592304 comp 74495452 asm 64 transits 0
+ERR ConnectionResetError(54, 'Connection reset by peer')
+T 9233 cash 38042198 nev 53030117 comp 80986928 asm 64 transits 0
+T 9240 cash 38163046 nev 53149954 comp 81107777 asm 64 transits 0
+T 9248 cash 38451174 nev 53436926 comp 81245904 asm 64 transits 0
+T 9256 cash 38589182 nev 53590923 comp 81401201 asm 64 transits 0
+T 9265 cash 38743827 nev 53727120 comp 81538558 asm 64 transits 0
+T 9280 cash 39001588 nev 53982704 comp 81796319 asm 64 transits 0
+T 9289 cash 39157098 nev 54136908 comp 81951828 asm 64 transits 0
+T 9297 cash 39296170 nev 54274822 comp 82090900 asm 64 transits 0
+T 9665 cash 45861136 nev 60785653 comp 88655866 asm 64 transits 0
+T 9672 cash 45982843 nev 60906413 comp 88777574 asm 64 transits 0
+T 9681 cash 46290679 nev 61213025 comp 88935409 asm 64 transits 0
+T 10048 cash 52764811 nev 67635978 comp 95409542 asm 64 transits 0
+T 10057 cash 52968738 nev 67837895 comp 95613469 asm 64 transits 0
+T 10072 cash 53307024 nev 68172831 comp 95951754 asm 64 transits 0
+ERR URLError(ConnectionResetError(54, 'Connection reset by peer'))
+ERR URLError(TimeoutError(60, 'Operation timed out'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))
+ERR URLError(gaierror(8, 'nodename nor servname provided, or not known'))

@@ -1,0 +1,1 @@
+{"dest": "eml2_halo", "park": "sso_polar", "az": -15.0, "ctl": "csat_ctl8", "rocket_bp": "heavyo", "sat_bp": "relay1", "fuel": {"lox": 686.97, "lch4": 143.0, "lh2": 30.03}, "unit_cost": 790000, "reserve": 30000, "min_gap": 3, "stop_tick": 0, "scrap_stage": true}
