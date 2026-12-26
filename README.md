@@ -32,7 +32,7 @@ state across restarts. They cannot verify server acceptance or orbital physics.
 ## Continuous integration and delivery
 
 GitHub Actions checks syntax and runs the suite on Python 3.11 and 3.14 on
-pushes, pull requests and manual runs. After both versions pass, main and
+pull requests, pushes to main, v-prefixed tags and manual runs. After both versions pass, main and
 v-prefixed tag runs outside pull requests provide a downloadable source archive
 under Actions → Infinity CI and delivery → Artifacts for 14 days.
 
@@ -41,3 +41,24 @@ It excludes credentials, logs and mission state. It does not deploy or launch
 anything. Use a fresh directory for offline testing. Never start the live
 manager as a smoke test. Even with stop_tick set to zero, it can still issue
 commands for existing hardware.
+
+## Recovery and retry limits
+
+Run one manager per state file. Each batch is saved with a fresh idempotency
+key before sending. After a timeout, disconnect or transient HTTP error, the
+manager retries the same payload and key before planning new work. The limit
+is four attempts including the initial send, even across restarts. Safe replay
+depends on server deduplication and its retention window.
+
+A full queue acknowledgement or successful duplicate response advances local
+submission counters. The legacy fields bound and last_launch track accepted
+requests, not final execution. An explicit missing controller in telemetry
+allows rebinding. Missing telemetry fields cannot confirm execution.
+
+State is flushed and atomically replaced on the same filesystem. On a corrupt
+checkpoint, retry exhaustion or ambiguous acknowledgement, stop and compare
+the saved request and m2.log with server receipts and telemetry. Preserve the
+checkpoint and restore a verified state before resuming. Deleting the file
+would reset numbering and lose outstanding keys. A pending request is retried
+with its original parameters even after configuration changes. Set pause to
+true to suspend retries while reconciling.

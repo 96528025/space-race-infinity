@@ -38,6 +38,10 @@ class SatelliteTests(unittest.TestCase):
         self.assertAlmostEqual(operate(satellite(), cool)["duty_cycle"], .79)
         self.assertEqual(hot["tm"], .15)
 
+    def test_flare_scrubs_memory_without_an_existing_error(self):
+        self.assertTrue(operate(satellite(flare_active=True, edac_seu_count=0), {}).get("edac_scrub", False))
+        self.assertFalse(operate(satellite(), {}).get("edac_scrub", False))
+
     def test_low_power_limits_load(self):
         out = operate(satellite(last_power_ratio=.9), {})
         self.assertAlmostEqual(out["duty_cycle"], .70)
