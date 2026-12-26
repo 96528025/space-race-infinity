@@ -4,16 +4,27 @@ import os
 import tempfile
 import time
 import uuid
+import zlib
 from http.client import HTTPException
 
 import sr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# The request may or may not have arrived, so only the same key is safe to resend.
+NETWORK_ERRORS = (OSError, HTTPException, EOFError, zlib.error,
+                  json.JSONDecodeError, UnicodeDecodeError)
+REJECTED = (400, 413, 422)  # The server refused the whole batch.
 def cfg():
     with open(os.path.join(HERE, "m2_cfg.json")) as config:
         return json.load(config)
 def log(*a):
     with open(os.path.join(HERE, "m2.log"), "a") as f: f.write(" ".join(str(x) for x in a) + "\n")
+def halt(message):
+    """Record why the manager stops, because stderr may not be kept."""
+    log("HALT", message)
+    raise RuntimeError(message)
+def backoff(attempts):
+    return min(60, 2.6 * 2 ** min(max(attempts, 1) - 1, 5))
 SP = os.path.join(HERE, "m2_state.json")
 def load():
     if not os.path.exists(SP):
@@ -27,6 +38,7 @@ def load():
             raise ValueError("invalid mission fields")
         return data
     except ValueError as error:
+        log("HALT", repr(error))
         raise ValueError(f"Invalid {SP}. Restore verified state before restarting.") from error
 
 
@@ -60,31 +72,38 @@ def batches(groups):
 
 
 def dispatch(state):
-    """Retry the exact persisted request. Acceptance is not a flight receipt."""
+    """Send the persisted request and return the delay before the next step.
+
+    Transient failures keep the request, so it is resent with the same key.
+    Acceptance is not a flight receipt.
+    """
     request = state["pending"]
     actions = request["actions"]
     tick = request["tick"]
-    if request.get("attempts", 0) >= 4:
-        raise RuntimeError(f"Retry limit for {request['key']}. Reconcile {SP}")
     request["attempts"] = request.get("attempts", 0) + 1
     save(state)
     try:
         status, body = sr.act(actions, key=request["key"])
-    except (OSError, HTTPException, json.JSONDecodeError) as error:
+    except NETWORK_ERRORS as error:
         log("RETRY", tick, request["key"], repr(error))
-        return False
+        return backoff(request["attempts"])
     log("ACT", tick, status, [a["kind"] for a in actions])
-    if status in (408, 429, 500, 502, 503, 504):
-        return False
+    if status in (408, 429) or status >= 500:
+        return backoff(request["attempts"])
+    if status in REJECTED:
+        log("REJECTED", tick, request["key"], status, json.dumps(body), json.dumps(actions))
+        del state["pending"]
+        save(state)
+        return 60
     if status == 200:
         if not isinstance(body, dict) or body.get("ok") is False:
-            raise RuntimeError(f"Unconfirmed request {request['key']}. Reconcile {SP}")
+            halt(f"Unconfirmed request {request['key']}. Reconcile {SP}")
         count = body.get("queued")
         if not (body.get("deduplicated") is True and body.get("ok") is True
                 or type(count) is int and count == len(actions)):
-            raise RuntimeError(f"Ambiguous acceptance for {request['key']}. Reconcile {SP}")
+            halt(f"Ambiguous acceptance for {request['key']}. Reconcile {SP}")
     else:
-        raise RuntimeError(f"HTTP {status} for {request['key']}. Reconcile {SP}")
+        halt(f"HTTP {status} for {request['key']}. Reconcile {SP}")
     for action in actions:
         if action["kind"] == "bind_site_autonomy" and action.get("program_id") == "hub_ctl":
             aid = action["assembly_id"]
@@ -95,23 +114,27 @@ def dispatch(state):
             state["last_launch"] = tick
     del state["pending"]
     save(state)
-    return True
+    return 0
 
 
 last_t = 0
 while True:
-    c = cfg()
+    try:
+        c = cfg()
+    except (OSError, ValueError) as error:  # It may be mid-edit.
+        log("CONFIG", repr(error))
+        time.sleep(3)
+        continue
     if c.get("pause"):
         time.sleep(3)
         continue
     st = load()
     if st.get("pending"):
-        dispatch(st)
-        time.sleep(2.6)
+        time.sleep(dispatch(st) or 2.6)
         continue
     try:
         s, w = sr.get("/v1/company/whoami")
-    except (OSError, HTTPException, json.JSONDecodeError) as error:
+    except NETWORK_ERRORS as error:
         log("RETRY", repr(error))
         time.sleep(3)
         continue
@@ -122,7 +145,7 @@ while True:
         last_t = tick
         try:
             s2, t = sr.get("/v1/company/telemetry?compact=1")
-        except (OSError, HTTPException, json.JSONDecodeError) as error:
+        except NETWORK_ERRORS as error:
             log("RETRY", repr(error))
             time.sleep(3)
             continue
@@ -176,8 +199,10 @@ while True:
             {"kind": "refuel_assembly", "assembly_id": R, "lox_tonnes": f["lox"], "lch4_tonnes": f["lch4"], "lh2_tonnes": f["lh2"]},
             {"kind": "launch_transit", "assembly_id": R, "destination_node": c["park"], "launch_azimuth_deg": c["az"], "kits": [K]},
         ])
+    delay = 0
     for batch in batches(groups):
         st["pending"] = {"key": uuid.uuid4().hex, "actions": batch, "tick": tick}
-        if not dispatch(st):
+        delay = dispatch(st)
+        if delay:
             break
-    time.sleep(2.6)
+    time.sleep(delay or 2.6)

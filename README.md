@@ -46,18 +46,24 @@ commands for existing hardware.
 
 Run one manager per state file. Each batch is saved with a fresh idempotency
 key before sending. After a timeout, disconnect or transient HTTP error, the
-manager retries the same payload and key before planning new work. The limit
-is four attempts including the initial send, even across restarts. Safe replay
-depends on server deduplication and its retention window.
+manager retries the same payload and key before planning new work. The delay
+doubles from 2.6 to at most 60 seconds, with no attempt limit, even across
+restarts. Safe replay depends on server deduplication and its retention window,
+which is not verified here.
+
+HTTP 400, 413 and 422 reject the whole batch. It is logged as REJECTED and
+dropped, and planning resumes after 60 seconds. Other refusals, such as 401,
+403 and 409, stop the manager and keep the request. An unreadable configuration
+file is logged and read again after three seconds.
 
 A full queue acknowledgement or successful duplicate response advances local
 submission counters. The legacy fields bound and last_launch track accepted
 requests, not final execution. An explicit missing controller in telemetry
 allows rebinding. Missing telemetry fields cannot confirm execution.
 
-State is flushed and atomically replaced on the same filesystem. On a corrupt
-checkpoint, retry exhaustion or ambiguous acknowledgement, stop and compare
-the saved request and m2.log with server receipts and telemetry. Preserve the
+State is flushed and atomically replaced on the same filesystem. A corrupt
+checkpoint, unclear refusal or ambiguous acknowledgement stops the manager with
+a HALT line in m2.log. Compare the saved request and m2.log with server receipts and telemetry. Preserve the
 checkpoint and restore a verified state before resuming. Deleting the file
 would reset numbering and lose outstanding keys. A pending request is retried
 with its original parameters even after configuration changes. Set pause to

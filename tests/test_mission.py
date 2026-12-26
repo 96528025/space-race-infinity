@@ -5,6 +5,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+import zlib
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -27,8 +28,8 @@ class MissionTests(unittest.TestCase):
         self.state = self.work / "m2_state.json"
         self.calls = []
 
-    def tick(self, tick=20, cash=0, weather="clear", results=None, **telemetry):
-        (self.work / "m2_cfg.json").write_text(json.dumps(self.cfg))
+    def tick(self, tick=20, cash=0, weather="clear", results=None, config=None, **telemetry):
+        (self.work / "m2_cfg.json").write_text(json.dumps(self.cfg) if config is None else config)
         company = {"tick": tick, "cash_usd": cash,
                    "home_spaceport": {"weather": {"clearance": weather}}}
         responses = {"/v1/company/whoami": company,
@@ -44,9 +45,10 @@ class MissionTests(unittest.TestCase):
                 return result
             return 200, {"ok": True, "queued": len(actions)}
         api.act.side_effect = submit
-        with patch.dict(sys.modules, {"sr": api}), patch("time.sleep", side_effect=EndOfTick):
+        with patch.dict(sys.modules, {"sr": api}), patch("time.sleep", side_effect=EndOfTick) as sleep:
             with self.assertRaises(EndOfTick):
                 runpy.run_path(str(self.work / "m2.py"))
+        self.slept = sleep.call_args.args[0]
         log = self.work / "m2.log"
         if log.exists():
             self.assertNotIn("ERR ", log.read_text())
@@ -114,12 +116,50 @@ class MissionTests(unittest.TestCase):
             self.tick(cash=900000, results=[(200, {"ok": True, "queued": 1})])
         self.assertEqual(json.loads(self.state.read_text())["n"], 1)
 
-    def test_retry_limit_survives_restarts(self):
-        for i in range(4):
+    def test_long_outage_backs_off_then_recovers(self):
+        delays = []
+        for i in range(8):
             self.tick(tick=20+i, cash=900000, results=[(503, {})])
-        with self.assertRaisesRegex(RuntimeError, "Retry limit"):
-            self.tick(tick=24, cash=900000)
-        self.assertEqual(self.calls, [self.calls[0]] * 4)
+            delays.append(self.slept)
+        self.assertEqual(delays, [2.6, 5.2, 10.4, 20.8, 41.6, 60, 60, 60])
+        self.tick(tick=28)
+        self.assertEqual(self.slept, 2.6)
+        self.assertEqual(self.calls, [self.calls[0]] * 9)
+        state = json.loads(self.state.read_text())
+        self.assertEqual(state["n"], 2)
+        self.assertNotIn("pending", state)
+
+    def test_truncated_compressed_reply_is_retried(self):
+        for error in (EOFError(), zlib.error()):
+            self.tick(cash=900000, results=[error])
+        self.tick(tick=21)
+        self.assertEqual(self.calls, [self.calls[0]] * 3)
+
+    def test_rejected_batch_is_logged_and_replanned(self):
+        for status in (400, 413, 422):
+            with self.subTest(status=status):
+                self.tick(cash=900000, results=[(status, {"error": "bad_request"})])
+                self.assertEqual(self.slept, 60)
+                state = json.loads(self.state.read_text())
+                self.assertEqual((state["n"], state["last_launch"]), (1, 0))
+                self.assertNotIn("pending", state)
+                self.assertIn(f"{self.calls[-1][1]} {status}", (self.work / "m2.log").read_text())
+        self.tick(tick=21, cash=900000)
+        self.assertEqual(self.calls[-1][0][0]["label"], "R1")
+        self.assertEqual(len({key for _, key in self.calls}), 4)
+
+    def test_unclear_refusal_halts_and_keeps_request(self):
+        for status in (401, 409):
+            with self.subTest(status=status):
+                with self.assertRaisesRegex(RuntimeError, f"HTTP {status}"):
+                    self.tick(cash=900000, results=[(status, {})])
+                self.assertIn(f"HALT HTTP {status}", (self.work / "m2.log").read_text())
+                self.assertEqual(json.loads(self.state.read_text())["pending"]["key"], self.calls[0][1])
+
+    def test_config_mid_edit_waits_without_sending(self):
+        self.assertEqual(self.tick(cash=900000, config='{"dest":'), [])
+        self.assertIn("CONFIG", (self.work / "m2.log").read_text())
+        self.assertEqual(len(self.tick(cash=900000)), 1)
 
     def test_crash_after_acceptance_keeps_original_request(self):
         import os
