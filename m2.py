@@ -1,12 +1,17 @@
 """EML2 pipeline manager: Earth -> sso_polar parking -> eml2_halo (low_energy) -> deploy+bind."""
 import json, time, os, sr
 HERE = os.path.dirname(os.path.abspath(__file__))
-def cfg(): return json.load(open(os.path.join(HERE, "m2_cfg.json")))
+def cfg():
+    with open(os.path.join(HERE, "m2_cfg.json")) as config:
+        return json.load(config)
 def log(*a):
     with open(os.path.join(HERE, "m2.log"), "a") as f: f.write(" ".join(str(x) for x in a) + "\n")
 SP = os.path.join(HERE, "m2_state.json")
 def load():
-    return json.load(open(SP)) if os.path.exists(SP) else {"n": 1, "bound": [], "last_launch": 0}
+    if not os.path.exists(SP):
+        return {"n": 1, "bound": [], "last_launch": 0}
+    with open(SP) as state:
+        return json.load(state)
 last_t = 0
 while True:
     try:
@@ -62,7 +67,8 @@ while True:
                 {"kind": "launch_transit", "assembly_id": R, "destination_node": c["park"], "launch_azimuth_deg": c["az"], "kits": [K]},
             ]
             st["n"] = n + 1; st["last_launch"] = tick
-        json.dump(st, open(SP, "w"))
+        with open(SP, "w") as state:
+            json.dump(st, state)
         for i in range(0, len(acts), 60):
             s3, r = sr.act(acts[i:i+60]); log("ACT", tick, s3, [a["kind"] for a in acts[i:i+60]])
         time.sleep(2.6)

@@ -1,0 +1,48 @@
+name: Infinity CI and delivery
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check Python syntax
+        run: python -m compileall -q *.py gnc tests
+      - name: Run offline regression tests
+        run: python -B -m unittest discover -s tests -v
+
+  deliver:
+    needs: test
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package tracked source only
+        run: |
+          git archive --format=zip --output=infinity.zip HEAD -- README.md m2_cfg.json m2.py sr.py do.py ingest.py stand.py dish.py pad2.py repay.py 'gnc/*.py' 'tests/*.py'
+          unzip -t infinity.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: infinity-${{ github.sha }}
+          path: infinity.zip
+          if-no-files-found: error
+          retention-days: 14

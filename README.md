@@ -19,3 +19,25 @@ Final result: rank 4 of 128, Net Economic Value about $68.4M.
 ## Setup
 
 The API token is read from a `.token` file in this folder. It is not in the repository.
+
+## Offline tests
+
+Run `python3 -B -m unittest discover -s tests -v` from the repository root.
+No packages, API credentials or network connection are needed. The flight and
+satellite tests supply local versions of the simulator's math helpers. Mission
+tests copy the manager to a temporary directory, replace the Space Race client
+with a fake and stop at the first sleep. They check outgoing commands and local
+state across restarts. They cannot verify server acceptance or orbital physics.
+
+## Continuous integration and delivery
+
+GitHub Actions checks syntax and runs the suite on Python 3.11 and 3.14 on
+pushes, pull requests and manual runs. After both versions pass, main and
+v-prefixed tag runs outside pull requests provide a downloadable source archive
+under Actions → Infinity CI and delivery → Artifacts for 14 days.
+
+The archive contains scripts, tests, README and the checked-in configuration.
+It excludes credentials, logs and mission state. It does not deploy or launch
+anything. Use a fresh directory for offline testing. Never start the live
+manager as a smoke test. Even with stop_tick set to zero, it can still issue
+commands for existing hardware.
